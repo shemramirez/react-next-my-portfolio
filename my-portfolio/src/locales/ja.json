@@ -1,0 +1,139 @@
+{
+  "metadata": {
+    "default": "Shem Ramirez | ソフトウェアエンジニア",
+    "template": "%s | Shem Ramirez",
+    "description": "ソフトウェアエンジニア、Shem Ramirezのポートフォリオです。日本とフィリピンで4年間、iOS向けFX取引アプリやReact Nativeを使ったAndroid向けPOSシステムを開発してきました。"
+  },
+  "navigation": {
+    "home": "ホーム",
+    "about": "自己紹介",
+    "projects": "開発実績",
+    "homeLabel": "Shem Ramirezのホームページ"
+  },
+  "home": {
+    "title": "ソフトウェアエンジニア",
+    "viewProjects": "開発実績を見る",
+    "intro": "フィリピンを拠点に、モバイルアプリの開発に4年間携わってきました。現在はAlliance Software, Inc.に勤務しています。特にiOS開発とReactに関心があり、日々の作業を少しでも楽にするアプリづくりを楽しんでいます。"
+  },
+  "about": {
+    "title": "自己紹介",
+    "contact": "連絡先",
+    "experience": "職務経歴",
+    "outside": "趣味",
+    "explore": "開発実績を見る",
+    "greeting": "はじめまして、",
+    "workplace": "です。フィリピンの東ネグロス州を拠点に、",
+    "basedIn": "でソフトウェアエンジニアとして働いています。",
+    "bio": [
+      "日本でキャリアをスタートし、SwiftとUIKitを使ってFX取引用のiOSネイティブアプリを開発しました。フィリピンでは小売業向けのシステム開発に携わり、React NativeやReactを使った開発からJavaによるバックエンド開発まで、技術の幅を広げてきました。",
+      "今でも特に面白いと感じるのは、iOSのネイティブアプリ開発です。Appleのフレームワークを試したり、機能が増えても保守しやすいようにクリーンアーキテクチャを取り入れたりしています。",
+      "新しい技術に挑戦し、他の開発者から学びながら、直感的に使えるソフトウェアを一緒につくる機会を探しています。"
+    ],
+    "hobbies": "休日は{game}で遊んだり、語学を勉強したり、知らない街を歩いたりしています。旅先でさまざまな文化に触れるのも楽しみの一つです。ときどきスノーボードにも出かけます。"
+  },
+  "skills": {
+    "title": "技術スキル",
+    "ios": "iOS開発",
+    "frontend": "モバイル・フロントエンド",
+    "backend": "バックエンド・外部連携",
+    "architecture": "アーキテクチャ・設計パターン",
+    "storage": "データベース・ストレージ",
+    "tools": "開発ツール",
+    "testing": "テスト・CI/CD",
+    "cloud": "クラウド・プラットフォーム"
+  },
+  "projects": {
+    "jump": "プロジェクトを選択",
+    "technologies": "使用技術",
+    "caption": "App Storeの画像は、開発当時より新しいバージョンのものを含む場合があります。画像を選択すると拡大できます。",
+    "noLinks": "ストアへのリンクは未確認です",
+    "inHouse": "社内プロジェクト",
+    "discontinued": "ストアでの配信は終了しました",
+    "appStore": "App Store",
+    "googlePlay": "Google Play",
+    "intro": "小売業向けの決済システム、FX取引アプリ、NFCを活用したアプリなど、これまでに携わったモバイルアプリ開発の事例をご紹介します。",
+    "items": {
+      "pos": {
+        "description": "飲食店や小売店向けのAndroid版POSシステムです。業務用端末やセルフ注文端末に対応し、販売処理、決済端末やQR Phを使った支払い、帳票作成ができます。オフラインでもお客様自身で注文できます。",
+        "dates": "現在開発中",
+        "name": "CloudPOS Android",
+        "website": "AllianceCloudPOS"
+      },
+      "gaitame-fx": {
+        "description": "iPhoneで為替相場を確認し、FX取引の注文を出せるアプリです。",
+        "dates": "2024年9月〜2025年2月",
+        "name": "Gaitame FX",
+        "website": "インストール方法",
+        "firstPreview": "GFXアプリの概要",
+        "secondPreview": "GFXアプリのプレビュー画像2"
+      },
+      "nfc-bus": {
+        "description": "iOSアプリからNFCタグを読み書きできるSwift製ライブラリです。デモ用のバス乗降アプリでは、乗車時と降車時にタグを読み取って乗降を記録します。",
+        "dates": "2023年10月〜2024年9月",
+        "name": "NFCライブラリ・バス乗降アプリ",
+        "website": "GitHubでライブラリを見る"
+      },
+      "toretore-fx": {
+        "description": "ゲーム感覚でFX取引を練習できるシミュレーションアプリです。為替チャートを見ながら取引を体験し、レベルアップを目指します。",
+        "dates": "2023年8月〜2024年12月",
+        "name": "トレトレFX",
+        "website": "ゲーム公式サイト",
+        "firstPreview": "取引ゲーム画面",
+        "secondPreview": "チャート画面"
+      },
+      "oh-fx": {
+        "description": "住信SBIネット銀行のお客様がスマートフォンからFX取引の注文を出せるアプリです。",
+        "dates": "2024年4月〜2024年7月",
+        "name": "OH! FX",
+        "website": "開発会社の実績紹介"
+      },
+      "sbi-renewal": {
+        "description": "SBI新生銀行のiOS向けFX取引アプリをリニューアルし、スマートフォンでの操作を考慮して画面を再設計しました。",
+        "dates": "2023年4月〜2025年2月",
+        "name": "SBI Renewal FX"
+      },
+      "calendar": {
+        "description": "Googleカレンダーから日本のカレンダー情報を取得し、独自のカレンダー画面に表示する社内向けiOSアプリです。",
+        "dates": "2023年2月〜2023年5月",
+        "name": "社内向けカレンダーアプリ"
+      }
+    }
+  },
+  "icon": {
+    "view": "App Storeで{name}を見る",
+    "missing": "{name}のApp Storeリンクはありません",
+    "unavailable": "リンクなし"
+  },
+  "screenshot": {
+    "open": "{label}を拡大表示",
+    "unavailable": "画像を表示できません"
+  },
+  "experience": {
+    "alliance": {
+      "role": "ソフトウェアエンジニア（React Native・バックエンド）",
+      "summary": "React NativeとTypeScriptを使って、Android版CloudPOSの開発・保守を担当しています。飲食店や小売店向けの取引処理、売上計算、帳票作成に加え、セルフ注文端末やオフラインでの注文機能も開発しています。",
+      "responsibilities": [
+        "割引、税額、返金、複数の支払い方法を組み合わせた決済に関する処理を実装。",
+        "Android版CloudPOSにAUBの決済端末とQR Phを連携。",
+        "フィリピン内国歳入庁（BIR）の要件に沿った帳票機能を開発。",
+        "取引データを端末に保存し、通信復旧時に同期することで、オフラインでの販売に対応。",
+        "Javaによるバックエンドサービス、REST API、SAP連携機能の開発に参加。",
+        "QA担当者やバックエンド開発者と連携し、リリース前のテストと本番環境での不具合対応を担当。"
+      ]
+    },
+    "mobileInternet": {
+      "role": "iOSエンジニア",
+      "summary": "為替相場をリアルタイムで確認し、FX取引の注文を出せるiOSネイティブアプリの開発・保守を担当しました。主にSwiftとUIKitを使用し、Objective-CやSwiftUIでも開発しました。",
+      "responsibilities": [
+        "VIPERを採用し、画面表示とビジネスロジックを分離して取引機能を実装。",
+        "URLSessionとAlamofireを使ってREST APIと連携し、データの取得・同期処理を実装。",
+        "Android開発者、デザイナー、プロダクトマネージャーと協力し、両OSで機能の一貫性を確保。",
+        "不具合の修正、パフォーマンス改善、iOSとXcodeの新バージョンへの対応を担当。",
+        "アプリの技術資料を作成し、単体テスト、結合テスト、システムテストを実施。",
+        "App Storeへの申請とリリース後の稼働状況の監視を担当。",
+        "AppleのCore NFCを使い、NFCタグを読み書きできる再利用可能なライブラリを開発。",
+        "カレンダーアプリとFX取引を学べるゲームの開発を主導。"
+      ]
+    }
+  }
+}

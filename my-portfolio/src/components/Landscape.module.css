@@ -1,0 +1,90 @@
+.scene {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12%;
+  isolation: isolate;
+}
+
+.control {
+  display: none;
+  position: absolute;
+  bottom: 4%;
+  right: 4%;
+  padding: 10px;
+  color: white;
+  background: #103832;
+  border: 1px solid #ffffff80;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.control:focus-within {
+  outline: 2px solid white;
+  outline-offset: 2px;
+}
+
+.play, .control:has(:checked) .pause {
+  display: none;
+}
+
+.control:has(:checked) .play {
+  display: block;
+}
+
+.train {
+  transform: translateX(21px);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .control {
+    display: block;
+  }
+
+  .train {
+    animation: crossing 14s steps(200) -7s infinite;
+  }
+
+  .clouds {
+    animation: drift 18s steps(14) infinite alternate;
+  }
+
+  .ripples {
+    animation: shimmer 3s steps(4) infinite alternate;
+  }
+
+  .scene:has(:checked) g, .scene:has(:checked) path {
+    animation-play-state: paused;
+  }
+}
+
+@keyframes crossing {
+  from { transform: translateX(-79px); }
+  to { transform: translateX(121px); }
+}
+
+@keyframes drift {
+  from { transform: translateX(-7px); }
+  to { transform: translateX(7px); }
+}
+
+@keyframes shimmer {
+  to { transform: translateX(4px); opacity: 0.55; }
+}
+
+:global(body:has(#night-mode:checked)) .scene {
+  --skyTop: #18294d;
+  --skyMid: #283962;
+  --skyLow: #444d85;
+  --skyEdge: #9278a0;
+  --cloud: #676b9a;
+  --peak: #496197;
+  --shade: #374775;
+  --snow: #c8dafa;
+  --ice: #90a5dc;
+  --hill: #243a60;
+  --water: #29557a;
+  --reflection: #1b3d56;
+  --glint: #e3e9ff;
+  --pines: #0a1c34;
+  --needles: #1e4156;
+}

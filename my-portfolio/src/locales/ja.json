@@ -12,6 +12,7 @@
     "homeLabel": "Shem Ramirezのホームページ"
   },
   "home": {
+    "pauseScene": "風景のアニメーションを一時停止",
     "title": "ソフトウェアエンジニア",
     "viewProjects": "開発実績を見る",
     "intro": "フィリピンを拠点に、モバイルアプリの開発に4年間携わってきました。現在はAlliance Software, Inc.に勤務しています。特にiOS開発とReactに関心があり、日々の作業を少しでも楽にするアプリづくりを楽しんでいます。"

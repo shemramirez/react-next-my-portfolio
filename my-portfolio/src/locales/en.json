@@ -12,6 +12,7 @@
     "homeLabel": "Shem Ramirez home"
   },
   "home": {
+    "pauseScene": "Pause landscape animation",
     "title": "Software Developer",
     "viewProjects": "View projects",
     "intro": "I’m a software developer based in the Philippines with four years of experience building mobile apps. I currently work at Alliance Software, Inc. I’m passionate about iOS development, React and building apps that make everyday tasks easier."

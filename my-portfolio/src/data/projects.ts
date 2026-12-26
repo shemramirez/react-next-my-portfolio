@@ -22,7 +22,7 @@ export const projects = [
     subtitle: "外貨ネクストネオ[GFX]-FXアプリ",
     dates: en.projects.items["gaitame-fx"].dates,
     description: en.projects.items["gaitame-fx"].description,
-    tools: ["UIKit", "Objective-C", "SwiftUI"],
+    tools: ["UIKit", "SwiftUI"],
   },
   {
     id: "nfc-bus",
@@ -47,7 +47,7 @@ export const projects = [
     subtitle: "トレーニングトレードFX",
     dates: en.projects.items["toretore-fx"].dates,
     description: en.projects.items["toretore-fx"].description,
-    tools: ["Swift", "UIKit", "ChartsOrg", "Objective-C"],
+    tools: ["Swift", "UIKit", "ChartsOrg"],
   },
   {
     id: "oh-fx",
@@ -57,7 +57,7 @@ export const projects = [
     subtitle: "住信SBIネット銀行 Oh! FX",
     dates: en.projects.items["oh-fx"].dates,
     description: en.projects.items["oh-fx"].description,
-    tools: ["Objective-C"],
+    tools: ["Swift", "Objective-C"],
   },
   {
     id: "sbi-renewal",
@@ -65,7 +65,7 @@ export const projects = [
     availability: en.projects.discontinued,
     dates: en.projects.items["sbi-renewal"].dates,
     description: en.projects.items["sbi-renewal"].description,
-    tools: ["Objective-C"],
+    tools: ["Swift", "Objective-C"],
   },
   {
     id: "calendar",
@@ -76,3 +76,4 @@ export const projects = [
     tools: ["Swift", "UIKit", "Google Calendar API"],
   },
 ];
+    subtitle: "日本のカレンダーアプリ",

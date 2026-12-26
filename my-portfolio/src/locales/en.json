@@ -1,0 +1,139 @@
+{
+  "metadata": {
+    "default": "Shem Ramirez | Software Developer",
+    "template": "%s | Shem Ramirez",
+    "description": "Shem Ramirez is a software developer with four years of experience in Android point-of-sale software, React Native and native iOS trading apps."
+  },
+  "navigation": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "homeLabel": "Shem Ramirez home"
+  },
+  "home": {
+    "title": "Software Developer",
+    "viewProjects": "View projects",
+    "intro": "I’m a software developer based in the Philippines with four years of experience building mobile apps. I currently work at Alliance Software, Inc. I’m passionate about iOS development, React and building apps that make everyday tasks easier."
+  },
+  "about": {
+    "title": "About me",
+    "contact": "Contact",
+    "experience": "Experience",
+    "outside": "Outside of work",
+    "explore": "Explore my projects",
+    "greeting": "Hi, I’m ",
+    "workplace": ". I’m a software developer at ",
+    "basedIn": " based in Negros Oriental, Philippines.",
+    "bio": [
+      "I started my career in Japan, building native iOS apps for foreign exchange traders with Swift and UIKit. In the Philippines, I’ve expanded into React Native, React and Java backend development while working on retail software.",
+      "Native iOS development is still what excites me most. I enjoy exploring Apple’s frameworks and applying Clean Architecture to keep apps easy to maintain as they grow.",
+      "I’m open to opportunities to explore new technologies, learn from other developers and build software that feels intuitive to use."
+    ],
+    "hobbies": "Away from the keyboard, I enjoy playing {game}, learning languages and exploring new places. One of my favorite parts of traveling is getting to know different cultures. When I get the chance, I go snowboarding, too."
+  },
+  "skills": {
+    "title": "Technical skills",
+    "ios": "iOS development",
+    "frontend": "Mobile & frontend",
+    "backend": "Backend & integrations",
+    "architecture": "Architecture & design patterns",
+    "storage": "Databases & storage",
+    "tools": "Development tools",
+    "testing": "Testing & CI/CD",
+    "cloud": "Cloud & platforms"
+  },
+  "projects": {
+    "jump": "Jump to project",
+    "technologies": "Technologies",
+    "caption": "App Store previews may show a newer version. Select a screenshot to enlarge it.",
+    "noLinks": "No verified store links",
+    "inHouse": "In-house project",
+    "discontinued": "No longer available in app stores",
+    "appStore": "App Store",
+    "googlePlay": "Google Play",
+    "intro": "My mobile development work spans retail payments, foreign exchange trading, NFC and native iOS applications.",
+    "items": {
+      "pos": {
+        "description": "CloudPOS Android supports food and beverage (F&B) and retail operations on Android devices, including industrial hardware and self-service kiosks. Staff can process sales, accept terminal and QR Ph payments, and generate reports. Customers can place orders independently, even offline.",
+        "dates": "Current project",
+        "name": "CloudPOS Android",
+        "website": "AllianceCloudPOS"
+      },
+      "gaitame-fx": {
+        "description": "Gaitame FX lets traders monitor currency markets and place foreign exchange orders from an iPhone.",
+        "dates": "Sep 2024 – Feb 2025",
+        "name": "Gaitame FX",
+        "website": "Installation guide",
+        "firstPreview": "GFX app overview",
+        "secondPreview": "GFX app preview 2"
+      },
+      "nfc-bus": {
+        "description": "This Swift library lets iOS apps read and write NFC tags. A companion bus app demonstrates how two scans can record the start and end of a trip.",
+        "dates": "Oct 2023 – Sep 2024",
+        "name": "NFC Library & Bus App",
+        "website": "View library on GitHub"
+      },
+      "toretore-fx": {
+        "description": "ToreTore FX turns foreign exchange trading into a simulation game. Players follow price charts, practice trades and advance through levels.",
+        "dates": "Aug 2023 – Dec 2024",
+        "name": "ToreTore FX",
+        "website": "Game website",
+        "firstPreview": "Trading game",
+        "secondPreview": "Chart view"
+      },
+      "oh-fx": {
+        "description": "OH! FX gives SBI Net Bank customers a mobile interface for placing foreign exchange orders.",
+        "dates": "Apr 2024 – Jul 2024",
+        "name": "OH! FX",
+        "website": "Developer portfolio"
+      },
+      "sbi-renewal": {
+        "description": "SBI Renewal FX is an updated version of SBI Shinsei Bank’s iOS app for foreign exchange trading, with redesigned screens for mobile users.",
+        "dates": "Apr 2023 – Feb 2025",
+        "name": "SBI Renewal FX"
+      },
+      "calendar": {
+        "description": "An internal iOS app that displays entries from Google’s Japanese calendar in a custom calendar view.",
+        "dates": "Feb 2023 – May 2023",
+        "name": "In-house Calendar App"
+      }
+    }
+  },
+  "icon": {
+    "view": "View {name} on the App Store",
+    "missing": "{name} App Store link: Not available",
+    "unavailable": "Not available"
+  },
+  "screenshot": {
+    "open": "Open full image of {label}",
+    "unavailable": "Preview unavailable"
+  },
+  "experience": {
+    "alliance": {
+      "role": "Software Developer — React Native & Backend",
+      "summary": "I develop and maintain CloudPOS for Android using React Native and TypeScript. My work covers transaction processing, sales calculations and reporting for food and beverage (F&B) and retail operations. I also develop features for self-service kiosks and offline self-ordering.",
+      "responsibilities": [
+        "Implement business rules for discounts, taxes, refunds and split payments.",
+        "Integrate AUB payment terminals and QR Ph into CloudPOS for Android.",
+        "Develop reporting features for Philippine Bureau of Internal Revenue (BIR) requirements.",
+        "Enable offline sales by storing transactions locally and synchronizing records when connectivity returns.",
+        "Contribute to Java backend services, REST APIs and SAP integrations.",
+        "Collaborate with QA engineers and backend developers to test releases and resolve production issues."
+      ]
+    },
+    "mobileInternet": {
+      "role": "iOS Developer",
+      "summary": "I built and maintained native iOS apps that let traders follow currency markets in real time and place foreign exchange orders. I worked primarily with Swift and UIKit, alongside Objective-C and SwiftUI.",
+      "responsibilities": [
+        "Built trading features using VIPER to keep interface code separate from business logic.",
+        "Integrated REST APIs with URLSession and Alamofire to retrieve and synchronize application data.",
+        "Worked with Android developers, designers and product managers to keep features consistent across platforms.",
+        "Fixed defects, improved performance and updated apps for new iOS and Xcode releases.",
+        "Wrote application documentation and ran unit, integration and system tests.",
+        "Managed App Store submissions and monitored apps after release.",
+        "Developed a reusable library with Apple’s Core NFC framework to read and write NFC tags.",
+        "Led development of a calendar app and a game that teaches foreign exchange trading."
+      ]
+    }
+  }
+}

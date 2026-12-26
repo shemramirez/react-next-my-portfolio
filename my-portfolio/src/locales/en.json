@@ -45,10 +45,14 @@
     "cloud": "Cloud & platforms"
   },
   "projects": {
-    "jump": "Jump to project",
+    "filters": {
+      "label": "Filter projects",
+      "all": "All",
+      "professional": "Professional",
+      "inHouse": "In-house"
+    },
     "technologies": "Technologies",
     "caption": "App Store previews may show a newer version. Select a screenshot to enlarge it.",
-    "noLinks": "No verified store links",
     "inHouse": "In-house project",
     "discontinued": "No longer available in app stores",
     "appStore": "App Store",

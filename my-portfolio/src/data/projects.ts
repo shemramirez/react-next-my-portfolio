@@ -2,6 +2,7 @@ import en from "@/locales/en.json";
 export const projects = [
   {
     id: "pos",
+    category: "professional",
     name: en.projects.items["pos"].name,
     website: { label: en.projects.items["pos"].website, url: "https://alliancecloudpos.com/" },
     dates: en.projects.items["pos"].dates,
@@ -10,6 +11,7 @@ export const projects = [
   },
   {
     id: "gaitame-fx",
+    category: "professional",
     storeId: "1564693486",
     icon: "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/4a/92/f64a92bf-76fa-96e7-7771-72462363cdb5/AppIcon-0-0-1x_U007ephone-0-6-0-85-220.png/512x512bb.jpg",
     name: en.projects.items["gaitame-fx"].name,
@@ -26,6 +28,7 @@ export const projects = [
   },
   {
     id: "nfc-bus",
+    category: "inHouse",
     website: { label: en.projects.items["nfc-bus"].website, url: "https://github.com/shemramirez/iphone_nfc_library" },
     name: en.projects.items["nfc-bus"].name,
     availability: en.projects.inHouse,
@@ -35,6 +38,7 @@ export const projects = [
   },
   {
     id: "toretore-fx",
+    category: "professional",
     storeId: "6469671583",
     icon: "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b5/25/2e/b5252ec3-00db-40b1-8114-1f2cfc570b09/AppIcon-1x_U007emarketing-0-6-0-85-220-0.png/512x512bb.jpg",
     name: en.projects.items["toretore-fx"].name,
@@ -51,6 +55,7 @@ export const projects = [
   },
   {
     id: "oh-fx",
+    category: "professional",
     name: en.projects.items["oh-fx"].name,
     availability: en.projects.discontinued,
     website: { label: en.projects.items["oh-fx"].website, url: "https://wwwjp.mobileit.co.jp/homepage-business-solutions/mobile-applications/development/" },
@@ -61,6 +66,7 @@ export const projects = [
   },
   {
     id: "sbi-renewal",
+    category: "professional",
     name: en.projects.items["sbi-renewal"].name,
     availability: en.projects.discontinued,
     dates: en.projects.items["sbi-renewal"].dates,
@@ -69,11 +75,12 @@ export const projects = [
   },
   {
     id: "calendar",
+    category: "inHouse",
     name: en.projects.items["calendar"].name,
+    subtitle: "日本のカレンダーアプリ",
     availability: en.projects.inHouse,
     dates: en.projects.items["calendar"].dates,
     description: en.projects.items["calendar"].description,
     tools: ["Swift", "UIKit", "Google Calendar API"],
   },
 ];
-    subtitle: "日本のカレンダーアプリ",

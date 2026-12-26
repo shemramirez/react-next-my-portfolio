@@ -45,10 +45,14 @@
     "cloud": "クラウド・プラットフォーム"
   },
   "projects": {
-    "jump": "プロジェクトを選択",
+    "filters": {
+      "label": "開発実績を絞り込む",
+      "all": "すべて",
+      "professional": "商用開発",
+      "inHouse": "社内開発"
+    },
     "technologies": "使用技術",
     "caption": "App Storeの画像は、開発当時より新しいバージョンのものを含む場合があります。画像を選択すると拡大できます。",
-    "noLinks": "ストアへのリンクは未確認です",
     "inHouse": "社内プロジェクト",
     "discontinued": "ストアでの配信は終了しました",
     "appStore": "App Store",

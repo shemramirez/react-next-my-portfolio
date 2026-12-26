@@ -10,7 +10,7 @@ export default function ProjectScreenshot({ url, label, labels }: Props) {
   const [failed, setFailed] = useState(false);
 
   if (failed) {
-    return <span className="self-center text-sm text-slate-600">{labels.unavailable}</span>;
+    return <span className="self-center text-sm text-muted">{labels.unavailable}</span>;
   }
 
   return (

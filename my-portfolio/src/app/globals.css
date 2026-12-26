@@ -17,3 +17,101 @@
 .section-title {
   @apply text-2xl font-semibold tracking-tight;
 }
+
+@theme inline {
+  --color-ink: var(--foreground);
+  --color-muted: var(--secondary);
+  --color-panel: var(--surface);
+  --color-line: var(--divider);
+  --color-accent: var(--highlight);
+}
+
+body {
+  --foreground: #123c34;
+  --secondary: #425765;
+  --surface: #e2eee5;
+  --divider: #123c3430;
+  --highlight: #146454;
+  --paper: #faf9f4;
+  --sky: #c2edea;
+  --ridge: #add3c5;
+  --forest: #19574a;
+  --leaves: #539678;
+  --soil: #6b4637;
+  --grass: #71b94c;
+  --window: #ffe5a6;
+  --stars: transparent;
+  background: var(--paper);
+  color: var(--foreground);
+}
+
+body:has(#night-mode:checked) {
+  color-scheme: dark;
+  --foreground: #f5f5de;
+  --secondary: #c2d3e8;
+  --surface: #253853;
+  --divider: #b4d7fa4d;
+  --highlight: #9beacb;
+  --paper: #101d32;
+  --sky: #24345c;
+  --ridge: #334574;
+  --forest: #102239;
+  --leaves: #225065;
+  --soil: #241e39;
+  --grass: #429881;
+  --window: #ffbe50;
+  --stars: #fff4b5;
+}
+
+body::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 32rem;
+  pointer-events: none;
+  z-index: -1;
+  background:
+    linear-gradient(transparent 0%, var(--paper) 96%),
+    radial-gradient(circle at 15% 18%, var(--stars) 1px, transparent 1.5px) 0 0 / 139px 91px,
+    radial-gradient(circle at 80% 65%, var(--stars) 1px, transparent 1.5px) 0 0 / 211px 108px,
+    var(--sky);
+}
+
+body:not(:has(#night-mode:checked)) .night-only,
+body:has(#night-mode:checked) .day-only {
+  display: none;
+}
+
+body:has(#night-mode:checked) :focus-visible {
+  outline-color: var(--highlight);
+}
+
+.pixel-link {
+  @apply inline-block rounded-sm border-2 border-ink bg-ink px-5 py-3 font-mono text-sm font-bold;
+  box-shadow: 3px 3px 0 var(--grass);
+  color: var(--paper);
+}
+
+.pixel-link:active {
+  transform: translate(2px, 2px);
+  box-shadow: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  #night-mode + svg, .pixel-link {
+    transition: transform 120ms steps(3);
+  }
+
+  #night-mode:checked + svg {
+    transform: rotate(-12deg);
+  }
+
+  .night-only {
+    animation: appear 600ms steps(5);
+  }
+}
+
+@keyframes appear {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

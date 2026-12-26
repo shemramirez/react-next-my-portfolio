@@ -1,1 +1,19 @@
 @import "tailwindcss";
+
+@layer base {
+  h1 {
+    @apply text-5xl font-semibold tracking-[-0.055em] sm:text-7xl;
+  }
+
+  a:hover {
+    @apply underline underline-offset-4;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-4 outline-teal-700;
+  }
+}
+
+.section-title {
+  @apply text-2xl font-semibold tracking-tight;
+}

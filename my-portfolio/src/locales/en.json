@@ -14,12 +14,13 @@
     "language": "JP – Switch to Japanese"
   },
   "home": {
-    "pauseScene": "Pause landscape animation",
     "title": "Software Developer",
     "viewProjects": "View projects",
     "intro": "I’m a software developer based in the Philippines with four years of experience building mobile applications. I started my career building native iOS apps in Japan. I now build mobile point-of-sale apps using React Native and TypeScript.",
     "all": "All projects",
-    "switchScene": "Show Philippine landscape"
+    "mute": "Mute",
+    "unmute": "Unmute",
+    "musicError": "Music unavailable"
   },
   "about": {
     "resume": "Download résumé (PDF)",

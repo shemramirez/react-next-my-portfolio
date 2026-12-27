@@ -1,17 +1,11 @@
 import type en from "@/locales/en.json";
+import { MusicToggle } from "./MusicToggle";
 import styles from "./Landscape.module.css";
 
 export function Landscape({ labels }: { labels: typeof en.home }) {
   return (
-    <figure className={styles.world}>
+    <figure>
       <div className={styles.scene}>
-        <label className={styles.control}>
-          <input type="checkbox" className="sr-only" aria-label={labels.pauseScene} />
-          <svg aria-hidden="true" viewBox="0 0 12 12" fill="currentColor" className="size-4">
-            <path className={styles.pause} d="M2 1h3v10H2zM7 1h3v10H7z" />
-            <path className={styles.play} d="M2 1v10l9-5z" />
-          </svg>
-        </label>
         <svg aria-hidden="true" viewBox="0 0 120 100" shapeRendering="crispEdges" className="w-full">
           <defs>
             <g id="pine" fill="var(--pines, #103832)">
@@ -44,7 +38,7 @@ export function Landscape({ labels }: { labels: typeof en.home }) {
           </g>
           <path fill="#245952" d="M34 12h3v2h2v-2h3v1h-2v2h-4v-2h-2zm10 5h2v1h2v-1h2v1h-2v1h-2v-1h-2z"/>
 
-          <g className={styles.japan}>
+          <g>
             {/* Snow line, foothills and lake */}
             <path fill="var(--peak, #538f88)" d="M0 58v-6h10v-3h8v-3h7v-3h6v-4h5v-4h4v-4h4v-4h4v-4h12v3h4v4h4v4h4v4h5v4h6v3h6v3h9v3h12v7z" />
             <path fill="var(--shade, #397671)" d="M0 58v-5h16v-3h10v-3h9v-4h6v-4h5v-5h5v-5h5v4h-2v5h-3v6h-3v4h-3v4h-5v6z" />
@@ -71,31 +65,11 @@ export function Landscape({ labels }: { labels: typeof en.home }) {
             <use href="#pine" x="76" y="34" transform="scale(1.5)" />
             <path fill="#ffb574" d="M29 89h2v2h-2zm6 5h2v2h-2zm47-2h2v2h-2zm12-8h2v2h-2z" />
           </g>
-          <g className={styles.island}>
-            <path fill="var(--peak, #9d7366)" d="M0 39h13v-5h8v-4h12v4h7v5h7v4h6v4h11v4h15v14H0z"/>
-            <path fill="var(--hill, #365e53)" d="M0 48h18v-4h9v-3h6v4h12v4h10v5h7v7H0zM120 39h-10v4h-9v4h-6v5h-9v8h34z"/>
-            <path fill="var(--water, #53acaa)" d="M0 58h120v42H0z"/>
-            <path fill="var(--reflection, #378888)" d="M0 59h54v2H35v2H20v2H0zm120-1H94v3h12v3h14zM0 78h120v16H0z"/>
-            <path className={styles.ripples} fill="var(--glint, #ffe39a)" d="M75 59h16v2H75zm-7 5h22v1H68zm6 4h20v1H74zm-5 5h17v2H69zm-26 6h15v1H43zm50-2h11v1H93z"/>
-            <g className={styles.sail}>
-              <path fill="#fff3d3" d="M54 48h2v18H42v-3h3v-4h3v-4h3v-4h3z"/>
-              <path fill="#fa804d" d="M58 53h2v4h2v4h2v5h-6z"/>
-              <path fill="#193e43" d="M39 68h30v2h-3v2H43v-2h-4z"/>
-            </g>
-            <path fill="var(--shade, #ffcb8e)" d="M0 73h18v4h12v4h18v3h17v4h24v-4h12v-3h19v19H0z"/>
-            <path fill="var(--pines, #123d38)" d="M0 76h10v3h13v4h17v4h12v4h22v3h12v-4h11v-4h13v-5h10v19H0z"/>
-            <use href="#palm" transform="translate(22 37) scale(1.8)"/>
-            <use href="#palm" transform="translate(109 56) scale(-1.15 1.15)"/>
-            <path fill="#ff9667" d="M10 85h3v3h-3zm19 3h2v2h-2zm8 4h3v2h-3zm56 1h2v2h-2z"/>
-          </g>
         </svg>
       </div>
-      <label className={styles.switchScene} title={labels.switchScene}>
-        <input className="sr-only" type="checkbox" value="philippines" aria-label={labels.switchScene} />
-        <svg aria-hidden="true" viewBox="0 0 16 16" className="size-4" fill="currentColor">
-          <path d="M2 4h9V1l4 4-4 4V6H2zm12 8H5v3l-4-4 4-4v3h9z" />
-        </svg>
-      </label>
+      <figcaption className="mt-1 flex flex-wrap items-center justify-center gap-x-4 text-sm font-medium text-muted">
+        <MusicToggle labels={labels} />
+      </figcaption>
     </figure>
   );
 }

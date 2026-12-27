@@ -14,12 +14,13 @@
     "language": "EN – 英語に切り替える"
   },
   "home": {
-    "pauseScene": "風景のアニメーションを一時停止",
     "title": "ソフトウェアエンジニア",
     "viewProjects": "開発実績を見る",
     "intro": "フィリピンを拠点に活動するソフトウェアエンジニアで、モバイルアプリの開発経験は4年です。日本でiOSネイティブアプリの開発からキャリアをスタートし、現在はReact NativeとTypeScriptでモバイルPOSアプリを開発しています。",
     "all": "すべての実績を見る",
-    "switchScene": "フィリピンの風景を表示"
+    "mute": "ミュート",
+    "unmute": "ミュート解除",
+    "musicError": "再生できません"
   },
   "about": {
     "resume": "英文履歴書をダウンロード（PDF）",

@@ -1,7 +1,3 @@
-.world {
-  position: relative;
-}
-
 .scene {
   position: relative;
   overflow: hidden;
@@ -9,49 +5,11 @@
   isolation: isolate;
 }
 
-.control, .switchScene {
-  position: absolute;
-  bottom: 4%;
-  right: 4%;
-  padding: 13px;
-  color: white;
-  background: #103832;
-  border: 1px solid #ffffff80;
-  border-radius: 50%;
-  cursor: pointer;
-}
-
-.control {
-  display: none;
-}
-
-.switchScene {
-  right: auto;
-  left: 4%;
-}
-
-.control:focus-within, .switchScene:focus-within {
-  outline: 2px solid white;
-  outline-offset: 2px;
-}
-
-.play, .control:has(:checked) .pause {
-  display: none;
-}
-
-.control:has(:checked) .play {
-  display: block;
-}
-
 .train {
   transform: translateX(21px);
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .control {
-    display: block;
-  }
-
   .train {
     animation: crossing 14s linear -7s infinite;
   }
@@ -62,10 +20,6 @@
 
   .ripples {
     animation: shimmer 3s ease-in-out infinite alternate;
-  }
-
-  .scene:has(:checked) g, .scene:has(:checked) path {
-    animation-play-state: paused;
   }
 }
 
@@ -99,27 +53,4 @@
   --glint: #e3e9ff;
   --pines: #0a1c34;
   --needles: #1e4156;
-}
-
-.world:has([value="philippines"]:checked) .japan,
-.world:not(:has([value="philippines"]:checked)) .island {
-  display: none;
-}
-
-:global(body:not(:has(#night-mode:checked))) .world:has([value="philippines"]:checked) .scene {
-  --skyTop: #f8ae88;
-  --skyMid: #ffc58c;
-  --skyLow: #ffda93;
-  --skyEdge: #ffb575;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .sail {
-    animation: float 9s ease-in-out infinite alternate;
-  }
-}
-
-@keyframes float {
-  from { transform: translateX(-8px); }
-  to { transform: translateX(10px); }
 }

@@ -1,3 +1,7 @@
+.world {
+  position: relative;
+}
+
 .scene {
   position: relative;
   overflow: hidden;
@@ -5,8 +9,7 @@
   isolation: isolate;
 }
 
-.control {
-  display: none;
+.control, .switchScene {
   position: absolute;
   bottom: 4%;
   right: 4%;
@@ -18,7 +21,16 @@
   cursor: pointer;
 }
 
-.control:focus-within {
+.control {
+  display: none;
+}
+
+.switchScene {
+  right: auto;
+  left: 4%;
+}
+
+.control:focus-within, .switchScene:focus-within {
   outline: 2px solid white;
   outline-offset: 2px;
 }
@@ -41,15 +53,15 @@
   }
 
   .train {
-    animation: crossing 14s steps(200) -7s infinite;
+    animation: crossing 14s linear -7s infinite;
   }
 
   .clouds {
-    animation: drift 18s steps(14) infinite alternate;
+    animation: drift 18s ease-in-out infinite alternate;
   }
 
   .ripples {
-    animation: shimmer 3s steps(4) infinite alternate;
+    animation: shimmer 3s ease-in-out infinite alternate;
   }
 
   .scene:has(:checked) g, .scene:has(:checked) path {
@@ -87,4 +99,27 @@
   --glint: #e3e9ff;
   --pines: #0a1c34;
   --needles: #1e4156;
+}
+
+.world:has([value="philippines"]:checked) .japan,
+.world:not(:has([value="philippines"]:checked)) .island {
+  display: none;
+}
+
+:global(body:not(:has(#night-mode:checked))) .world:has([value="philippines"]:checked) .scene {
+  --skyTop: #f8ae88;
+  --skyMid: #ffc58c;
+  --skyLow: #ffda93;
+  --skyEdge: #ffb575;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .sail {
+    animation: float 9s ease-in-out infinite alternate;
+  }
+}
+
+@keyframes float {
+  from { transform: translateX(-8px); }
+  to { transform: translateX(10px); }
 }

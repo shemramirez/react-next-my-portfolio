@@ -2,7 +2,7 @@
 
 An English and Japanese portfolio about building mobile software in Japan and the Philippines. Explore seven projects, from iOS trading apps to Android point-of-sale software, through a pixel-art interface built with Next.js.
 
-[View the résumé (PDF)](my-portfolio/public/ShemRamirez_Resume.pdf) · [Browse projects](#project-guide) · [Run locally](#run-locally) · [Update content](#update-content) · [Deploy](#deployment)
+[View the résumé (PDF)](my-portfolio/public/ShemRamirez_Resume.pdf) · [Run locally](#run-locally) · [Update content](#update-content)
 
 ![English desktop homepage with a mountain railway, an introduction to Shem Ramirez and three illustrated project covers](docs/images/home.png)
 
@@ -23,22 +23,6 @@ An English and Japanese portfolio about building mobile software in Japan and th
 On narrow screens, Home, About and Projects move into a fixed bottom navigation bar. The language and theme controls remain in the header.
 
 </details>
-
-## Project guide
-
-These are the applications featured in the portfolio. Their implementation stacks are separate from the Next.js stack used to present them.
-
-| Project | What it does | Technologies |
-| --- | --- | --- |
-| CloudPOS Android | Handles sales, terminal and QR payments, and offline self-service ordering. | React Native, React, Android, Java |
-| Gaitame FX | Lets iPhone users follow currency markets and place foreign exchange orders. | UIKit, SwiftUI |
-| NFC Library & Bus App | Reads and writes NFC tags. A companion app uses two scans to record a bus trip. | Swift, UIKit, NDEF, NFCTag |
-| ToreTore FX | Turns trading practice into a simulation with price charts and levels. | Swift, UIKit, ChartsOrg |
-| OH! FX | Provides mobile foreign exchange ordering for SBI Net Bank customers. | Swift, Objective-C |
-| SBI Renewal FX | Updates the trading screens in SBI Shinsei Bank’s iOS app. | Swift, Objective-C |
-| Japanese Calendar App | Displays Japanese calendar entries in a custom iOS calendar view. | Swift, UIKit, Google Calendar API |
-
-The NFC and calendar projects appear under **In-house**. The other five are listed under **Professional**. See the [project records](my-portfolio/src/data/projects.ts) for the tools and links associated with each entry.
 
 ## Run locally
 
@@ -144,7 +128,7 @@ Paths in this table link directly to the files used by the application.
 3. Add the record to `getProjects(locale)` in [projects.ts](my-portfolio/src/data/projects.ts). Set its category to `professional` or `inHouse` and list the tools used. Include only verified links, icons and screenshots.
 4. Check the order. [HomeContent.tsx](my-portfolio/src/app/HomeContent.tsx) displays the first three entries. If the new project is featured, add its artwork to the cover map in [ProjectCover.tsx](my-portfolio/src/components/ProjectCover.tsx).
 5. Rebuild and open both detail routes directly. Check the language switch, category filter, image fallback and link back to the catalog.
-6. Update the project guide and screenshots above if the visible catalog changes.
+6. Update the screenshots above if the visible catalog changes.
 
 ## Validation
 
@@ -153,42 +137,3 @@ npm run lint
 npx --no-install tsc --noEmit
 npm run build
 ```
-
-There is no automated test script in [package.json](my-portfolio/package.json). Use these browser checks alongside the commands above.
-
-- [ ] Open Home, About and Projects in both languages.
-- [ ] Switch languages on a detail page and confirm the project stays the same.
-- [ ] Try all three filters, open a project and follow its return link.
-- [ ] Navigate using Tab, Shift+Tab, Enter and the arrow keys. Check the skip link and visible focus indicators.
-- [ ] Check day and night colors, scene switching and reduced motion.
-- [ ] At phone width, confirm the bottom navigation leaves the final links reachable and the page has no horizontal scroll.
-- [ ] Open the résumé and verify any new external links and images.
-- [ ] Refresh a nested URL on the deployed host to check direct navigation.
-
-## Deployment
-
-[Next.js configuration](my-portfolio/next.config.ts) sets `output: "export"`. [Wrangler configuration](my-portfolio/wrangler.jsonc) serves the generated `./out` directory. Build from the application directory so both tools resolve paths correctly.
-
-| Cloudflare setting | Value |
-| --- | --- |
-| Repository root for the build | `my-portfolio` |
-| Build command | `npm run build` |
-| Production branch | `main` |
-| Production Worker | `react-next-my-portfolio` |
-| Production deploy command | `npx wrangler deploy` |
-| Branch Preview command | `npx wrangler preview` |
-
-**Branch Previews** require a top-level `"previews": {}` entry in the Wrangler file on the branch being built. The current `main` configuration contains only the production settings. Check the branch configuration before enabling a Preview. Keep the Worker name aligned with the production Worker and select the tracking branch in Cloudflare.
-
-### Troubleshooting
-
-| Symptom | What to check |
-| --- | --- |
-| npm cannot find `package.json` | Run `pwd` and confirm the current directory ends in `my-portfolio`. |
-| A new project is missing from the export | Check its ID in `getProjects`, rebuild and look under both `out/projects/` and `out/ja/projects/`. |
-| A featured project has no illustration | Check that its ID matches a key in the cover map. |
-| The homepage loads but refreshing a project returns 404 | Confirm the host resolves clean URLs to the exported HTML files. |
-| Wrangler cannot find assets | Verify the build completed and `out/index.html` exists relative to the configured root. |
-| A Preview reports a Worker name mismatch | Check which command appears in that build's log. Verify the tracking branch, Preview command and Worker name before retrying. |
-
-For the hosting requirements, see [Cloudflare's Preview configuration guide](https://developers.cloudflare.com/workers/previews/configuration/).

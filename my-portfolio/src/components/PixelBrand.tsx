@@ -10,7 +10,7 @@ export function PixelBrand() {
 
 export function NightSwitch({ label }: { label: string }) {
   return (
-    <label className="grid size-10 cursor-pointer place-items-center rounded-lg border border-line bg-panel focus-within:outline-2 focus-within:outline-offset-2">
+    <label className="grid size-11 sm:size-10 cursor-pointer place-items-center rounded-lg border border-line bg-panel focus-within:outline-2 focus-within:outline-offset-2">
       <input id="night-mode" className="sr-only" type="checkbox" role="switch" aria-label={label} />
       <svg aria-hidden="true" viewBox="0 0 20 20" className="size-6" shapeRendering="crispEdges">
         <g className="day-only">

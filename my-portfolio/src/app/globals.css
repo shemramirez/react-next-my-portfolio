@@ -215,3 +215,47 @@ body:has(#night-mode:checked) :focus-visible {
 @keyframes flicker {
   50% { fill: #ff803c; }
 }
+
+@media (width < 40rem) {
+  html {
+    scroll-padding-bottom: calc(6rem + env(safe-area-inset-bottom));
+  }
+
+  body {
+    padding-bottom: calc(5rem + env(safe-area-inset-bottom));
+  }
+
+  .site-nav {
+    position: fixed;
+    z-index: 20;
+    inset: auto 0 calc(0.75rem + env(safe-area-inset-bottom));
+    width: min(24rem, 94%);
+    margin-inline: auto;
+    padding: 0.35rem;
+    border: 1px solid var(--divider);
+    border-radius: 1rem;
+    background: var(--paper);
+    box-shadow: 0 6px 24px #081f3533;
+  }
+
+  .site-nav .choice {
+    min-height: 3.25rem;
+    padding-inline: 0;
+    font-size: 0.8125rem;
+  }
+
+  .site-nav [aria-current] {
+    background: var(--foreground);
+    color: var(--paper);
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .site-nav .choice, .project-preview {
+      transition: scale 150ms ease, background-color 180ms ease;
+    }
+
+    .site-nav .choice:active, .project-preview:active {
+      scale: 0.96;
+    }
+  }
+}

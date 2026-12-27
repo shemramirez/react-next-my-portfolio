@@ -15,6 +15,8 @@
 }
 
 @theme inline {
+  --font-sans: "Avenir Next", "Segoe UI", "Hiragino Sans", "Yu Gothic UI", system-ui, sans-serif;
+  --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
   --color-ink: var(--foreground);
   --color-muted: var(--secondary);
   --color-panel: var(--surface);

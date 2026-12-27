@@ -17,7 +17,7 @@
     "pauseScene": "Pause landscape animation",
     "title": "Software Developer",
     "viewProjects": "View projects",
-    "intro": "I’m a software developer based in the Philippines with four years of experience building mobile applications. My journey started with native iOS development in Japan, and I now build mobile POS apps using React Native and TypeScript.",
+    "intro": "I’m a software developer based in the Philippines with four years of experience building mobile applications. I started my career building native iOS apps in Japan. I now build mobile point-of-sale apps using React Native and TypeScript.",
     "all": "All projects",
     "switchScene": "Show Philippine landscape"
   },
@@ -27,8 +27,8 @@
     "experience": "Experience",
     "outside": "Outside of work",
     "explore": "Explore my projects",
-    "workplace": "I’m a software developer at ",
-    "basedIn": " based in Negros Oriental, Philippines.",
+    "workplace": "I work as a software developer at ",
+    "basedIn": " I’m based in Negros Oriental, Philippines.",
     "bio": [
       "I started my career in Japan, building native iOS apps for foreign exchange traders with Swift and UIKit. In the Philippines, I’ve expanded into React Native, React and Java backend development while working on retail software.",
       "Native iOS development is still what excites me most. I enjoy exploring Apple’s frameworks and applying Clean Architecture to keep apps easy to maintain as they grow.",
@@ -64,7 +64,7 @@
     "discontinued": "No longer available in app stores",
     "appStore": "App Store",
     "googlePlay": "Google Play",
-    "intro": "My mobile development work spans retail payments, foreign exchange trading, NFC and native iOS applications.",
+    "intro": "I’ve built mobile apps for retail payments and foreign exchange trading, as well as an NFC library for iOS.",
     "items": {
       "pos": {
         "description": "CloudPOS Android supports food and beverage (F&B) and retail operations on Android devices, including industrial hardware and self-service kiosks. Staff can process sales, accept terminal and QR Ph payments, and generate reports. Customers can place orders independently, even offline.",

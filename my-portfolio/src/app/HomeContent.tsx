@@ -12,30 +12,30 @@ export function HomeContent({ locale }: { locale: Locale }) {
   const projects = getProjects(locale);
   return (
     <div lang={locale}>
-      <section className="grid items-center gap-10 md:grid-cols-[1.4fr_1fr]">
-        <div>
-          <p className="flex items-center gap-2 font-mono text-sm">
+      <section className="grid items-center gap-5 sm:gap-10 md:grid-cols-[1.4fr_1fr]">
+        <div className="max-sm:contents">
+          <p className="flex max-sm:justify-center items-center gap-2 font-mono text-sm">
             <span className="size-2 bg-[#dd552c]" />
             {copy.home.title}
           </p>
-          <h1 className="mt-4 text-[clamp(2.5rem,6.7vw,5.5rem)] leading-tight font-semibold tracking-[-0.065em]">
+          <h1 className="max-sm:-mt-4 max-sm:text-center max-sm:text-[clamp(2rem,12vw,4rem)] sm:mt-4 text-[clamp(2.5rem,6.7vw,5.5rem)] leading-tight font-semibold tracking-[-0.065em]">
             Shem Ramirez<span aria-hidden="true" className="ml-1 inline-block size-[0.12em] bg-[#df592d]" />
           </h1>
-          <p className="mt-4 max-w-lg text-lg leading-relaxed text-muted">
+          <p className="max-sm:order-3 sm:mt-4 max-w-lg sm:text-lg leading-relaxed text-muted">
             {copy.home.intro}
           </p>
-          <div className="mt-8 flex items-center gap-6 text-sm font-medium">
-            <Link href={pageUrl(locale, "/projects")} className="pixel-link">
+          <div className="max-sm:order-4 sm:mt-8 flex flex-wrap items-center gap-3 sm:gap-6 text-sm font-medium">
+            <Link href={pageUrl(locale, "/projects")} className="pixel-link max-sm:grow max-sm:text-center">
               {copy.home.viewProjects} →
             </Link>
-            <Link href={pageUrl(locale, "/about")}>{copy.about.title}</Link>
+            <Link className="max-sm:rounded-sm max-sm:border-2 max-sm:border-line max-sm:px-3 max-sm:py-3" href={pageUrl(locale, "/about")}>{copy.about.title}</Link>
           </div>
         </div>
-        <div className="mx-auto w-full max-w-sm">
+        <div className="mx-auto w-full max-w-sm max-sm:order-2 max-sm:max-w-[min(100%,38svh,24rem)]">
           <Landscape labels={copy.home} />
         </div>
       </section>
-      <section className="mt-16 sm:mt-20">
+      <section className="mt-12 sm:mt-20">
         <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
           <PixelHeading title={copy.navigation.projects} variant="section" />
           <Link className="text-sm font-semibold" href={pageUrl(locale, "/projects")}>{copy.home.all} →</Link>

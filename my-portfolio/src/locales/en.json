@@ -9,13 +9,16 @@
     "home": "Home",
     "about": "About",
     "projects": "Projects",
-    "homeLabel": "Shem Ramirez home"
+    "homeLabel": "Shem Ramirez home",
+    "language": "JP – Switch to Japanese"
   },
   "home": {
     "pauseScene": "Pause landscape animation",
     "title": "Software Developer",
     "viewProjects": "View projects",
-    "intro": "I’m a software developer based in the Philippines with four years of experience building mobile apps. I currently work at Alliance Software, Inc. I’m passionate about iOS development, React and building apps that make everyday tasks easier."
+    "intro": "I’m a software developer based in the Philippines with four years of experience building mobile applications. My journey started with native iOS development in Japan, and I now build mobile POS apps using React Native and TypeScript.",
+    "all": "All projects",
+    "switchScene": "Show Philippine landscape"
   },
   "about": {
     "title": "About me",
@@ -23,15 +26,15 @@
     "experience": "Experience",
     "outside": "Outside of work",
     "explore": "Explore my projects",
-    "greeting": "Hi, I’m ",
-    "workplace": ". I’m a software developer at ",
+    "workplace": "I’m a software developer at ",
     "basedIn": " based in Negros Oriental, Philippines.",
     "bio": [
       "I started my career in Japan, building native iOS apps for foreign exchange traders with Swift and UIKit. In the Philippines, I’ve expanded into React Native, React and Java backend development while working on retail software.",
       "Native iOS development is still what excites me most. I enjoy exploring Apple’s frameworks and applying Clean Architecture to keep apps easy to maintain as they grow.",
       "I’m open to opportunities to explore new technologies, learn from other developers and build software that feels intuitive to use."
     ],
-    "hobbies": "Away from the keyboard, I enjoy playing {game}, learning languages and exploring new places. One of my favorite parts of traveling is getting to know different cultures. When I get the chance, I go snowboarding, too."
+    "hobbies": "I enjoy playing {game}, learning languages and exploring new places. One of my favorite parts of traveling is getting to know different cultures. When I get the chance, I go snowboarding, too.",
+    "region": "Negros Oriental, Philippines"
   },
   "skills": {
     "title": "Technical skills",
@@ -42,7 +45,9 @@
     "storage": "Databases & storage",
     "tools": "Development tools",
     "testing": "Testing & CI/CD",
-    "cloud": "Cloud & platforms"
+    "cloud": "Cloud & platforms",
+    "testingTools": "XCTest, unit testing, integration testing, Jenkins, Azure DevOps, performance profiling",
+    "backendTools": "Java, RESTful APIs, SAP integration, Axios, URLSession, Alamofire"
   },
   "projects": {
     "filters": {
@@ -117,15 +122,17 @@
   "experience": {
     "alliance": {
       "role": "Software Developer — React Native & Backend",
-      "summary": "I develop and maintain CloudPOS for Android using React Native and TypeScript. My work covers transaction processing, sales calculations and reporting for food and beverage (F&B) and retail operations. I also develop features for self-service kiosks and offline self-ordering.",
+      "summary": "As technical lead for CloudPOS on Android, I oversee development and maintenance of the app for restaurants and retailers. I work directly on transaction processing, sales calculations and reporting in React Native and TypeScript, including support for self-service kiosks and offline ordering.",
       "responsibilities": [
-        "Implement business rules for discounts, taxes, refunds and split payments.",
-        "Integrate AUB payment terminals and QR Ph into CloudPOS for Android.",
-        "Develop reporting features for Philippine Bureau of Internal Revenue (BIR) requirements.",
-        "Enable offline sales by storing transactions locally and synchronizing records when connectivity returns.",
+        "Implement the rules that determine how discounts, taxes, refunds and split payments affect transaction totals.",
+        "Integrate AUB payment terminals and QR Ph into the Android app.",
+        "Build sales reports that meet Philippine Bureau of Internal Revenue (BIR) requirements.",
+        "Keep sales running offline by saving transactions on the device and syncing them when connectivity returns.",
         "Contribute to Java backend services, REST APIs and SAP integrations.",
-        "Collaborate with QA engineers and backend developers to test releases and resolve production issues."
-      ]
+        "Work with QA engineers and backend developers to test releases and resolve production issues."
+      ],
+      "dates": "2025 – Present",
+      "place": "Cebu, Philippines"
     },
     "mobileInternet": {
       "role": "iOS Developer",
@@ -139,7 +146,9 @@
         "Managed App Store submissions and monitored apps after release.",
         "Developed a reusable library with Apple’s Core NFC framework to read and write NFC tags.",
         "Led development of a calendar app and a game that teaches foreign exchange trading."
-      ]
+      ],
+      "dates": "2023 – 2025",
+      "place": "Tokyo, Japan"
     }
   }
 }

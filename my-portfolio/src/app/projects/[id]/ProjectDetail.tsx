@@ -52,6 +52,9 @@ export function ProjectDetail({ locale, id }: { locale: Locale; id: string }) {
         </div>
         <div>
           <p className="text-lg leading-relaxed text-muted">{project.description}</p>
+          {project.notice && (
+            <p className="mt-3 text-sm"><strong>{project.notice}</strong></p>
+          )}
           <ul aria-label={copy.projects.technologies} className="mt-5 flex flex-wrap gap-2">
             {project.tools.map((tool) => (
               <li key={tool} className="rounded-sm bg-panel px-3 py-1 text-sm">{tool}</li>

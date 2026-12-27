@@ -58,6 +58,7 @@ export function getProjects(locale: Locale) {
     },
     {
       id: "oh-fx",
+      icon: "/images/oh-fx.png",
       category: "professional",
       name: copy.projects.items["oh-fx"].name,
       availability: copy.projects.discontinued,
@@ -68,9 +69,10 @@ export function getProjects(locale: Locale) {
     },
     {
       id: "sbi-renewal",
+      icon: "/images/sbi-renewal.png",
       category: "professional",
       name: copy.projects.items["sbi-renewal"].name,
-      availability: copy.projects.discontinued,
+      notice: copy.projects.items["sbi-renewal"].notice,
       dates: copy.projects.items["sbi-renewal"].dates,
       description: copy.projects.items["sbi-renewal"].description,
       tools: ["Swift", "Objective-C"],

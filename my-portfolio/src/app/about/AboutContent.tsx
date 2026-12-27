@@ -28,6 +28,9 @@ export function AboutContent({ locale }: { locale: Locale }) {
             <a className="font-medium" href={`mailto:${contact.email}`}>{contact.email}</a>
             <a className="font-medium" href={`https://${contact.github}`}>{contact.github} ↗</a>
           </address>
+          <a className="pixel-link mt-5" href="/ShemRamirez_Resume.pdf" download>
+            {copy.about.resume} <span aria-hidden="true">↓</span>
+          </a>
         </section>
       </div>
 

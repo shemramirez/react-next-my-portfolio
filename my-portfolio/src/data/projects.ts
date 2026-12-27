@@ -61,7 +61,6 @@ export function getProjects(locale: Locale) {
       category: "professional",
       name: copy.projects.items["oh-fx"].name,
       availability: copy.projects.discontinued,
-      website: { label: copy.projects.items["oh-fx"].website, url: "https://wwwjp.mobileit.co.jp/homepage-business-solutions/mobile-applications/development/" },
       subtitle: "住信SBIネット銀行 Oh! FX",
       dates: copy.projects.items["oh-fx"].dates,
       description: copy.projects.items["oh-fx"].description,

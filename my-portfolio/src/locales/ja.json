@@ -95,8 +95,7 @@
       "oh-fx": {
         "description": "住信SBIネット銀行のお客様がスマートフォンからFX取引の注文を出せるアプリです。",
         "dates": "2024年4月〜2024年7月",
-        "name": "OH! FX",
-        "website": "開発会社の実績紹介"
+        "name": "OH! FX"
       },
       "sbi-renewal": {
         "description": "SBI新生銀行のiOS向けFX取引アプリをリニューアルし、スマートフォンでの操作を考慮して画面を再設計しました。",

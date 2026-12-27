@@ -3,37 +3,6 @@
   display: none;
 }
 
-.option:has(:focus-visible) {
-  outline: 2px solid var(--highlight);
-  outline-offset: 4px;
-}
-
-.option {
-  display: inline-flex;
-  align-items: center;
-  padding: 0.65rem clamp(0.5rem, 2vw, 0.875rem);
-  cursor: pointer;
-  background: var(--paper);
-  border: 2px solid var(--divider);
-  border-radius: 3px;
-  box-shadow: 0 3px var(--divider);
-  font-size: 0.875rem;
-  font-weight: 600;
-}
-
-.option:hover, .option:has(:focus-visible) {
-  text-decoration: none;
-  background: var(--surface);
-  border-color: var(--highlight);
-}
-
-.option:active, .option:has(:checked) {
-  color: var(--paper);
-  background: var(--foreground);
-  border-color: var(--foreground);
-  box-shadow: 0 2px var(--grass);
-}
-
 .project:target {
   position: relative;
   border-color: var(--grass);
@@ -49,22 +18,8 @@
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .option {
-    transition: transform 140ms steps(3), box-shadow 140ms steps(3);
-  }
-
-  .option:is(:hover, :has(:focus-visible)) {
-    transform: translateY(-2px);
-    box-shadow: 0 5px var(--grass);
-  }
-
-  .option:is(:active, :has(:checked)) {
-    transform: translateY(2px);
-    box-shadow: 0 1px var(--grass);
-  }
-
   .project:target::before {
-    animation: select 360ms steps(12);
+    animation: select 240ms ease-out;
   }
 
   @keyframes select {

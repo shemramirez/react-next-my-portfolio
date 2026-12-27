@@ -1,32 +1,15 @@
+.heading {
+  max-width: 100%;
+  height: auto;
+}
+
 @media (prefers-reduced-motion: no-preference) {
-  .letter {
-    animation: land 480ms steps(6) backwards;
-  }
-
-  .letter:hover {
-    transform: translateY(-1px);
-  }
-
-  .sprout {
-    animation: hop 900ms steps(10) 450ms 2;
-  }
-
-  .spark {
-    animation: sparkle 600ms steps(4) 450ms 3;
+  .heading {
+    animation: settle 160ms ease-out;
   }
 }
 
-@keyframes land {
-  from { transform: translateY(-3px); }
-  65% { transform: translateY(0.5px); }
+@keyframes settle {
+  from { transform: translateY(-4px); }
   to { transform: translateY(0); }
-}
-
-@keyframes hop {
-  0%, 70%, 100% { transform: translateY(0); }
-  35% { transform: translateY(-3px); }
-}
-
-@keyframes sparkle {
-  50% { opacity: 0.25; transform: translateY(-1px); }
 }

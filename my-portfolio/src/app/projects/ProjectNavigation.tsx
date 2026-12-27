@@ -1,14 +1,14 @@
-import en from "@/locales/en.json";
+import type en from "@/locales/en.json";
 import styles from "./projects.module.css";
 
 const FILTERS = ["all", "professional", "inHouse"] as const;
 
-export function ProjectNavigation() {
+export function ProjectNavigation({ labels }: { labels: typeof en.projects.filters }) {
   return (
-    <fieldset className={`${styles.filters} my-9 flex flex-wrap gap-3`}>
-      <legend className="sr-only">{en.projects.filters.label}</legend>
+    <fieldset className={`${styles.filters} my-9 flex flex-wrap gap-1 sm:gap-2`}>
+      <legend className="sr-only">{labels.label}</legend>
       {FILTERS.map((filter) => (
-        <label key={filter} className={styles.option}>
+        <label key={filter} className="choice">
           <input
             className="sr-only"
             type="radio"
@@ -16,7 +16,7 @@ export function ProjectNavigation() {
             value={filter}
             defaultChecked={filter === "all"}
           />
-          {en.projects.filters[filter]}
+          {labels[filter]}
         </label>
       ))}
     </fieldset>

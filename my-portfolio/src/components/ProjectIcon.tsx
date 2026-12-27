@@ -3,7 +3,6 @@
 import type en from "@/locales/en.json";
 import Image from "next/image";
 import { useState } from "react";
-import type { projects } from "@/data/projects";
 
 const artwork: Record<string, [string, string]> = {
   pos: ["#146658", "M5 10h38v28H5z M5 18h38 M12 30h9 M31 28l3 3 5-6"],
@@ -13,7 +12,7 @@ const artwork: Record<string, [string, string]> = {
   "sbi-renewal": ["#204261", "M6 18L24 7l18 11H6 M12 24v10m8-10v10m8-10v10m8-10v10 M6 40h36"],
 };
 
-type Props = { project: (typeof projects)[number]; labels: typeof en.icon; compact?: boolean };
+type Props = { project: { id: string; name: string; icon?: string; storeId?: string }; labels: typeof en.icon; compact?: boolean };
 
 export default function ProjectIcon({ project, labels, compact }: Props) {
   const [failed, setFailed] = useState(false);
@@ -50,7 +49,7 @@ export default function ProjectIcon({ project, labels, compact }: Props) {
       }}
       onLostPointerCapture={() => setDragged(false)}>
       {graphic}
-      <span className={`absolute inset-0 grid place-content-center bg-black/80 text-center text-xs font-medium text-white group-hover:opacity-100 group-focus:opacity-100 ${dragged ? "opacity-100" : "opacity-0"}`}>
+      <span className={`absolute inset-0 grid place-content-center bg-black/80 text-center text-xs font-medium text-white motion-safe:transition-opacity group-hover:opacity-100 group-focus:opacity-100 ${dragged ? "opacity-100" : "opacity-0"}`}>
         {labels.unavailable}
       </span>
     </button>

@@ -46,18 +46,18 @@ function TransitPass() {
   );
 }
 
-const covers = {
+const COVERS: Record<string, { background: string; Art: () => React.ReactNode }> = {
   pos: { background: "#c6dfce", Art: Receipt },
   "gaitame-fx": { background: "#12493f", Art: Chart },
   "nfc-bus": { background: "#f5a17c", Art: TransitPass },
 };
 
-export default function ProjectCover({ id }: { id: string }) {
-  if (!(id in covers)) return null;
-  const { background, Art } = covers[id as keyof typeof covers];
+export function ProjectCover({ id }: { id: string }) {
+  if (!COVERS[id]) return null;
+  const { background, Art } = COVERS[id];
   return (
     <svg aria-hidden="true" viewBox="0 0 360 220" style={{ background }}
-      className="w-full rounded-2xl">
+      className="w-full rounded-lg">
       <Art />
     </svg>
   );

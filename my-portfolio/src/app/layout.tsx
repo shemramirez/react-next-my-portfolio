@@ -21,7 +21,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main className="mx-auto w-full max-w-6xl flex-1 px-5 pt-10 pb-6 sm:px-10 sm:pt-14">{children}</main>
         <PixelHorizon />
         <footer className="mx-auto flex w-full max-w-6xl flex-wrap justify-between gap-3 px-5 py-7 text-sm sm:px-10">
-          <span lang="en">Shem Ramirez · {contact.location}</span>
+          <span lang="en">Shem Ramirez · {contact.region}</span>
           <a href={`mailto:${contact.email}`}>{contact.email} ↗</a>
         </footer>
       </body>

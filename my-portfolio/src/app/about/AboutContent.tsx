@@ -40,7 +40,6 @@ export function AboutContent({ locale }: { locale: Locale }) {
               <p className="mt-1 text-sm font-semibold text-muted">{job.place}</p>
               <h3 className="mt-2 text-xl font-semibold tracking-tight">{job.role}</h3>
               <p className="mt-3 font-medium">{job.company}</p>
-              <p className="mt-1 text-sm leading-relaxed text-muted">{job.location}</p>
             </header>
             <div className="max-w-2xl leading-relaxed">
               <p>{job.summary}</p>

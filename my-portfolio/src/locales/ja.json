@@ -5,6 +5,7 @@
     "description": "ソフトウェアエンジニア、Shem Ramirezのポートフォリオです。日本とフィリピンで4年間、iOS向けFX取引アプリやReact Nativeを使ったAndroid向けPOSシステムを開発してきました。"
   },
   "navigation": {
+    "skip": "本文へスキップ",
     "nightMode": "夜間モード",
     "home": "ホーム",
     "about": "自己紹介",

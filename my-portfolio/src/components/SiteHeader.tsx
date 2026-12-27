@@ -28,6 +28,9 @@ export function SiteHeader({ en, ja }: { en: NavigationLabels; ja: NavigationLab
 
   return (
     <header lang={locale} className="mx-auto flex w-full max-w-6xl flex-wrap items-center justify-between gap-y-5 px-5 py-5 sm:px-10">
+      <a href="#main-content" className="sr-only focus:not-sr-only focus:absolute focus:z-10 focus:rounded-md focus:bg-panel focus:p-3">
+        {labels.skip}
+      </a>
       <Link href={prefix || "/"} aria-label={labels.homeLabel}><PixelBrand /></Link>
       <nav className="order-last flex w-full justify-between gap-1 sm:order-none sm:ml-auto sm:mr-10 sm:w-auto sm:gap-2">
         {PAGES.map((page) => (

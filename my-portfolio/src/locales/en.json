@@ -5,6 +5,7 @@
     "description": "Shem Ramirez is a software developer with four years of experience in Android point-of-sale software, React Native and native iOS trading apps."
   },
   "navigation": {
+    "skip": "Skip to main content",
     "nightMode": "Night mode",
     "home": "Home",
     "about": "About",

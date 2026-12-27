@@ -50,6 +50,7 @@
     "backendTools": "Java, RESTful APIs, SAP integration, Axios, URLSession, Alamofire"
   },
   "projects": {
+    "details": "View details",
     "filters": {
       "label": "Filter projects",
       "all": "All",

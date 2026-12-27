@@ -50,6 +50,7 @@
     "backendTools": "Java、REST API、SAP連携、Axios、URLSession、Alamofire"
   },
   "projects": {
+    "details": "詳細を見る",
     "filters": {
       "label": "開発実績を絞り込む",
       "all": "すべて",

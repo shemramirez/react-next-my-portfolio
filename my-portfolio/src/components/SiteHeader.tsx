@@ -31,7 +31,7 @@ export function SiteHeader({ en, ja }: { en: NavigationLabels; ja: NavigationLab
       <Link href={prefix || "/"} aria-label={labels.homeLabel}><PixelBrand /></Link>
       <nav className="order-last flex w-full justify-between gap-1 sm:order-none sm:ml-auto sm:mr-10 sm:w-auto sm:gap-2">
         {PAGES.map((page) => (
-          <Link className="choice" key={page.key} href={prefix + page.path || "/"} aria-current={page.path === path ? "page" : undefined}>
+          <Link className="choice" key={page.key} href={prefix + page.path || "/"} aria-current={page.path === path ? "page" : path.startsWith(page.path + "/") && page.path ? "location" : undefined}>
             {labels[page.key]}
           </Link>
         ))}

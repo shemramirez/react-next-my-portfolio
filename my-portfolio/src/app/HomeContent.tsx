@@ -43,7 +43,7 @@ export function HomeContent({ locale }: { locale: Locale }) {
         <div className="grid gap-8 md:grid-cols-3 md:gap-6">
           {projects.slice(0, 3).map((project) => (
             <article key={project.id} className="relative">
-              <Link href={pageUrl(locale, `/projects#${project.id}`)}
+              <Link href={pageUrl(locale, `/projects/${project.id}`)}
                 className="project-preview block">
                 <ProjectCover id={project.id} />
                 <h3 className="mt-4 pr-18 text-lg font-semibold tracking-tight">

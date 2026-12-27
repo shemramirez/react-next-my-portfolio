@@ -147,12 +147,20 @@ body:has(#night-mode:checked) :focus-visible {
     transform: translateY(-2px);
   }
 
+  .project-preview {
+    transition: transform 180ms ease-out;
+  }
+
+  .project-preview h3 a {
+    transform: none;
+  }
+
   @media (hover: hover) {
     :is(a, button, header label, figure label, .choice):hover {
       transform: translateY(-2px);
     }
 
-    a.project-preview:hover {
+    .project-preview:hover {
       transform: translateY(-4px);
     }
   }

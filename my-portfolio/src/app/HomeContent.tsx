@@ -36,23 +36,28 @@ export function HomeContent({ locale }: { locale: Locale }) {
         </div>
       </section>
       <section className="mt-12 sm:mt-20">
-        <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
+        <div className="mb-4 flex flex-wrap items-center justify-between gap-x-3 sm:mb-6">
           <PixelHeading title={copy.navigation.projects} variant="section" />
-          <Link className="text-sm font-semibold" href={pageUrl(locale, "/projects")}>{copy.home.all} →</Link>
+          <Link className="inline-flex min-h-11 items-center text-sm font-semibold" href={pageUrl(locale, "/projects")}>{copy.home.all} →</Link>
         </div>
-        <div className="grid gap-8 md:grid-cols-3 md:gap-6">
+        <div className="grid gap-7 md:grid-cols-3 md:gap-5 lg:gap-6">
           {projects.slice(0, 3).map((project) => (
-            <article key={project.id} className="relative">
-              <Link href={pageUrl(locale, `/projects/${project.id}`)}
-                className="project-preview block">
-                <ProjectCover id={project.id} />
-                <h3 className="mt-4 pr-18 text-lg font-semibold tracking-tight">
-                  {project.name}
-                </h3>
-                <p className="mt-1 pr-18 text-sm leading-relaxed text-muted">{project.tools.join(" · ")}</p>
-              </Link>
-              <div className="absolute right-0 bottom-0">
-                <ProjectIcon project={{ id: project.id, name: project.name, icon: project.icon, storeId: project.storeId }} labels={copy.icon} compact />
+            <article key={project.id} className="project-preview relative">
+              <ProjectCover id={project.id} />
+              <div className="mt-3 flex items-start gap-3">
+                <div className="min-w-0 flex-1">
+                  <h3 className="text-lg leading-snug font-semibold tracking-tight">
+                    <Link className="block after:absolute after:inset-0 after:rounded-lg" href={pageUrl(locale, `/projects/${project.id}`)}>
+                      {project.name}
+                    </Link>
+                  </h3>
+                  <p className="mt-1 text-sm leading-relaxed text-muted">
+                    {project.tools.join(" · ")}
+                  </p>
+                </div>
+                <div className="relative order-first flex shrink-0 [&>*]:size-14">
+                  <ProjectIcon project={{ id: project.id, name: project.name, icon: project.icon, storeId: project.storeId }} labels={copy.icon} compact />
+                </div>
               </div>
             </article>
           ))}

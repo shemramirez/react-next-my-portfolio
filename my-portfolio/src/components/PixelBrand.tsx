@@ -1,5 +1,3 @@
-import en from "@/locales/en.json";
-
 export function PixelBrand() {
   return (
     <svg aria-hidden="true" viewBox="0 0 26 16" className="w-13 sm:w-16" shapeRendering="crispEdges">
@@ -10,10 +8,10 @@ export function PixelBrand() {
   );
 }
 
-export function NightSwitch() {
+export function NightSwitch({ label }: { label: string }) {
   return (
     <label className="grid size-10 cursor-pointer place-items-center rounded-lg border border-line bg-panel focus-within:outline-2 focus-within:outline-offset-2">
-      <input id="night-mode" className="sr-only" type="checkbox" role="switch" aria-label={en.navigation.nightMode} />
+      <input id="night-mode" className="sr-only" type="checkbox" role="switch" aria-label={label} />
       <svg aria-hidden="true" viewBox="0 0 20 20" className="size-6" shapeRendering="crispEdges">
         <g className="day-only">
           <path fill="#e16b24" d="M9 0h2v3H9zm0 17h2v3H9zM0 9h3v2H0zm17 0h3v2h-3zM3 3h2v2H3zm12 12h2v2h-2zM3 15h2v2H3zM15 3h2v2h-2zM7 5h6v2h2v6h-2v2H7v-2H5V7h2z"/>

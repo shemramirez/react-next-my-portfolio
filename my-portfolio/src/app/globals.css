@@ -5,10 +5,6 @@
     @apply text-5xl font-semibold tracking-[-0.055em] sm:text-7xl;
   }
 
-  a:hover {
-    @apply underline underline-offset-4;
-  }
-
   :focus-visible {
     @apply outline-2 outline-offset-4 outline-teal-700;
   }
@@ -92,14 +88,87 @@ body:has(#night-mode:checked) :focus-visible {
   color: var(--paper);
 }
 
+.choice {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding-inline: clamp(0.5rem, 2.5vw, 0.875rem);
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.choice:is([aria-current], :has(:checked)) {
+  background-color: var(--surface);
+  color: var(--highlight);
+}
+
+.choice:has(:focus-visible) {
+  outline: 2px solid var(--highlight);
+  outline-offset: 4px;
+}
+
+@media (hover: hover) {
+  a:not(.pixel-link):hover, .choice:hover {
+    color: var(--highlight);
+  }
+
+  .choice:where(:hover) {
+    background-color: color-mix(in srgb, var(--highlight) 8%, transparent);
+  }
+
+  header :is(a, label):hover {
+    border-color: var(--highlight);
+  }
+
+  .pixel-link:hover {
+    box-shadow: 4px 5px 0 var(--grass);
+  }
+}
+
 .pixel-link:active {
-  transform: translate(2px, 2px);
   box-shadow: none;
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  #night-mode + svg, .pixel-link {
-    transition: transform 120ms steps(3);
+  a, button, header label, figure label, .choice {
+    transition: transform 180ms ease-out, color 160ms ease-out,
+      border-color 160ms ease-out, background-color 160ms ease-out,
+      box-shadow 180ms ease-out;
+  }
+
+  :is(a, button):focus-visible,
+  :is(header, figure) label:has(:focus-visible),
+  .choice:has(:focus-visible) {
+    transform: translateY(-2px);
+  }
+
+  @media (hover: hover) {
+    :is(a, button, header label, figure label, .choice):hover {
+      transform: translateY(-2px);
+    }
+
+    a.project-preview:hover {
+      transform: translateY(-4px);
+    }
+  }
+
+  :is(a, button, header label, figure label, .choice):active {
+    transform: scale(0.98);
+  }
+
+  a.pixel-link:active {
+    transform: translate(2px, 2px);
+  }
+
+  label.choice:active {
+    transform: translateY(2px);
+  }
+
+  #night-mode + svg {
+    transition: transform 160ms ease-out;
   }
 
   #night-mode:checked + svg {
@@ -107,11 +176,40 @@ body:has(#night-mode:checked) :focus-visible {
   }
 
   .night-only {
-    animation: appear 600ms steps(5);
+    animation: appear 180ms ease-out;
   }
 }
 
 @keyframes appear {
   from { opacity: 0; }
   to { opacity: 1; }
+}
+
+.timeline-entry::before {
+  content: "";
+  position: absolute;
+  top: 2.75rem;
+  left: -6px;
+  width: 11px;
+  height: 11px;
+  background: var(--highlight);
+  box-shadow: 0 0 0 4px var(--paper);
+}
+
+.timeline-entry:first-of-type::before {
+  background: #df592d;
+}
+
+:lang(ja) {
+  line-break: strict;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  svg:hover .cabin-light {
+    animation: flicker 600ms steps(2) 2;
+  }
+}
+
+@keyframes flicker {
+  50% { fill: #ff803c; }
 }
